@@ -1,11 +1,10 @@
-import React from 'react';
 import './App.css';
-import PaymentForm from './Components/PaymentForm';
+import PaymentForm from './components/PaymentForm';
 
 function App() {
   return (
     <div className="App">
-      <PaymentForm/>
+      <PaymentForm />
     </div>
   );
 }
